@@ -84,8 +84,10 @@ Run it on demand from the **Actions** tab (`workflow_dispatch`).
 
 <!-- CHANGELOG:START -->
 
-_Last checked: 2026-11-30T18:04:57+00:00 (auto-updated weekly)_
+_Last checked: 2026-12-07T18:11:28+00:00 (auto-updated weekly)_
 
+- **2026-12-04** — [Billing contact email verification is now available](https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/) `Improvement` `Account Management` `Application Security`
+- **2026-12-04** — [Copilot usage metrics API adds user pull request activity](https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/) `Improvement` `Copilot` `Enterprise Management Tools`
 - **2026-11-25** — [Copilot code review billing will default to the organization](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization) `Improvement` `copilot`
 - **2026-11-23** — [Usage reports will include a user ID column starting December 1](https://github.blog/changelog/2026-11-23-usage-reports-will-include-a-user-id-column-starting-december-1) `Improvement` `account management` `enterprise management tools`
 - **2026-11-11** — [GitHub App support for Enterprise Copilot seat management](https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management) `Improvement` `copilot` `enterprise management tools`
@@ -104,8 +106,6 @@ _Last checked: 2026-11-30T18:04:57+00:00 (auto-updated weekly)_
 - **2026-10-13** — [Enterprise managed settings enforcement updates](https://github.blog/changelog/2026-10-13-enterprise-managed-settings-enforcement-updates) `Improvement` `client apps` `copilot`
 - **2026-10-12** — [Client telemetry user attribution and configurable capture](https://github.blog/changelog/2026-10-12-client-telemetry-user-attribution-and-configurable-capture) `Improvement` `client apps` `copilot`
 - **2026-10-10** — [New controls and chat improvements in Copilot for JetBrains](https://github.blog/changelog/2026-10-10-new-controls-and-chat-improvements-in-copilot-for-jetbrains) `Release` `copilot` `enterprise management tools`
-- **2026-10-08** — [Copilot code review: New organization billing options and controls](https://github.blog/changelog/2026-10-08-copilot-code-review-new-organization-billing-options-and-controls) `Improvement` `copilot`
-- **2026-10-06** — [Update your IDE to restore agent activity in Copilot usage metrics](https://github.blog/changelog/2026-10-06-update-your-ide-to-restore-agent-activity-in-copilot-usage-metrics) `Improvement` `account management` `copilot`
 <!-- CHANGELOG:END -->
 
 ## ☁️ Deployments
